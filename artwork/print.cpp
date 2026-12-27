@@ -2,6 +2,7 @@
 #include <opencv2/imgcodecs.hpp>
 #include <opencv2/imgproc.hpp>
 #include <webp/encode.h>
+#include "night-post.hpp"
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
@@ -51,16 +52,18 @@ Mat frame(const Mat &print, Size target, double topFraction) {
     return image;
 }
 
-void encode(const Mat &image, const fs::path &path) {
+void encode(const Mat &image, const fs::path &path, bool lossless) {
     fs::create_directories(path.parent_path());
     WebPConfig config;
     WebPPicture pic;
     WebPMemoryWriter writer;
     CV_Assert(WebPConfigInit(&config) && WebPPictureInit(&pic));
+    // Keep fine ink and warm window edges out of chroma subsampling.
+    config.lossless = lossless;
     config.quality = 96;
     config.use_sharp_yuv = 1;
     config.thread_level = 1;
-    config.method = 4;
+    config.method = lossless ? 2 : 4;
     pic.width = image.cols;
     pic.height = image.rows;
     pic.use_argb = 1;
@@ -87,6 +90,7 @@ int main(int argc, char **argv) {
     CV_Assert(wide.size() == Size(8688,2896));
     Mat standard = enlargement(name, "academy", "-academy");
     Mat tall = enlargement(name, "portraits", "-portrait");
+    if (scene == 1) night_post::finish(wide, standard, tall);
     std::ifstream frames("artwork/frames.tsv");
     if (!frames) return 1;
     string line, group, dimensions;
@@ -109,7 +113,7 @@ int main(int argc, char **argv) {
                 if (scene == 1) anchor = panorama ? .34 : .72;
                 if (!panorama && width > height && scene == 2) anchor = .62;
                 auto image = frame(print, {width, height}, anchor);
-                encode(image, folder / (name + ".webp"));
+                encode(image, folder / (name + ".webp"), scene == 1);
                 std::cout << name << ' ' << dimensions << std::endl;
             }
             first = false;

@@ -77,7 +77,45 @@ function read(path, size) {
   return pixels
 }
 
+// Look for five separated patches of pale cloth on a ring around the hub.
+// Average each five-degree sector across several Bayer cells so individual
+// dots, spars and the highlights on the tower cannot count as sails.
+function checkSails(rgb, path) {
+  // Mill centers and radii on the three drawings, before print.cpp crops.
+  const [width, height, anchor, cx, cy, rx, ry] = w > 2*h
+    ? [2172, 724, .34, 133, 377, 51, 52]
+    : w > h ? [1448, 1086, .72, 98, 584, 40, 42]
+            : [941, 1672, .5, 70, 969, 36, 41]
+  // The crop is a whole number of aspect-ratio units at 4×. On the
+  // ultrawide editions the entire windmill lies beyond the left edge.
+  const gcd = (a,b) => b ? gcd(b, a%b) : a
+  const divisor = gcd(w,h)
+  const unitW = w/divisor, unitH = h/divisor
+  const units = Math.floor(Math.min(4*width/unitW, 4*height/unitH))
+  const scale = 4*divisor/units
+  const x = (cx - Math.floor((4*width - unitW*units)/2)/4)*scale
+  const y = (cy - Math.round((4*height - unitH*units)*anchor)/4)*scale
+  if (x + rx*scale < 0) return
+  const cloth = Array.from({length: 72}, (_, i) => {
+    let light = 0
+    for (let d = -2; d <= 2; ++d) {
+      const angle = (5*i + d)*Math.PI/180
+      for (let r = 46; r < 74; r += 4) {
+        const col = Math.round(x + rx*scale*r/100*Math.cos(angle))
+        const row = Math.round(y + ry*scale*r/100*Math.sin(angle))
+        light += rgb[3*(row*w + col) + 1]
+      }
+    }
+    return light / 35 >= 62
+  })
+  // A real sail spans at least 15°. Reject narrow glints on the tower.
+  const count = cloth.filter((lit,i) => lit && !cloth.at(i-1) &&
+    cloth[(i+1) % cloth.length] && cloth[(i+2) % cloth.length]).length
+  if (count !== 5) throw Error('Expected five sails in ' + path + ', found ' + count)
+}
+
 function check(rgb, path) {
+  if (path.endsWith('1-night-post.webp')) checkSails(rgb, path)
   const seen = new Set()
   for (let i = 0; i < rgb.length; i += 3) {
     seen.add((rgb[i] << 16) | (rgb[i+1] << 8) | rgb[i+2])

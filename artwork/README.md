@@ -17,7 +17,14 @@ Real-ESRGAN x4plus-anime at 4×. The [print pass](print.cpp) mixes
 12% of the bicubic enlargement back in for brush texture. It keeps
 the crescent above the sails in the panorama and the courier’s boots
 inside the desktop frame. It crops to the exact aspect ratio of each
-panel and saves a quality 96 WebP intermediate under `build/continuous/`.
+panel and saves the continuous-tone WebP to `build/continuous/`.
+
+Night Post uses [eight additional paintings](details), including the
+five-sail rotor and the entire mail boat. The [placement pass](night-post.hpp)
+fits these to each composition at 4× before cropping. It blends the borders
+in open sky, foliage and water. The intermediate for Night Post is lossless
+to preserve the window frames and the lines between glass panels. Spore Tide
+and Last Beacon use quality 96.
 
 ## Printing the night scenes
 
@@ -32,6 +39,10 @@ short edge of at least 2000 pixels and single pixels on smaller displays.
 The exporter applies the pattern at the final size, saves lossless WebP,
 then decodes the file and checks every pixel. A tight crop may leave
 out an ink. All three full panoramas use 32.
+
+For Night Post the exporter also samples a ring around the windmill hub
+in the decoded print. Five separate arcs of lit cloth must be visible.
+The 21∶9 crops leave the entire mill outside the left edge.
 
 To rebuild, install a C++20 compiler, pkg-config, OpenCV 4 or 5, libwebp,
 Node.js, ImageMagick 7 and Real-ESRGAN. Put `realesrgan-ncnn-vulkan`
