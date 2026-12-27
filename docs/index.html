@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Wind Dark · 32-color wallpaper gallery</title>
+  <link rel="icon" href="../artwork/mark.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme:dark; color:#dae8ed; background:#091321; font:100%/1.5 Inter, system-ui, sans-serif }
+    * { box-sizing:border-box }
+    body { margin:0 auto; max-width:1920px; padding:0 clamp(16px,4vw,86px) 2rem }
+    body::before { content:""; display:block; height:8px; background:repeating-linear-gradient(-50deg,#ffb65c 0 24px,transparent 24px 44px,#62e4d7 44px 68px,transparent 68px 88px) }
+    h1,h2 { margin:0; line-height:1.04; font-family:"Source Serif 4 Display",Georgia,serif; font-weight:600; letter-spacing:-.03em }
+    h1 { font-size:clamp(2rem,4vw,4.7rem); display:flex; align-items:center; gap:.3em }
+    h1 img { width:1.48em; height:auto }
+    h2 { font-size:clamp(1.65rem,3vw,3rem) }
+    em { color:#ffb65c }
+    a { color:#62e4d7; text-underline-offset:.2em; font-weight:600 }
+    a:hover { color:#ff837e }
+    :focus-visible { outline:3px solid #ff837e; outline-offset:4px }
+    header,form,figcaption,footer { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; justify-content:space-between }
+    header { padding:clamp(1.5rem,3vw,3.8rem) 0 }
+    header a { font-size:.94rem }
+    form,footer { border-top:1px solid #41617a; padding:1rem 0 }
+    .choices { display:flex; gap:.4rem; flex-wrap:wrap }
+    button,select { color:#dae8ed; background:#091321; font:inherit; font-weight:600; padding:.55em .9em; border:1px solid #90a9bc; border-radius:4px; min-height:44px }
+    button { cursor:pointer }
+    button:hover,select:hover { background:#19394c }
+    button[aria-pressed=true] { color:#091321; background:#62e4d7; border-color:#62e4d7; text-decoration:underline; text-underline-offset:.25em }
+    label { color:#97adbe; display:flex; flex-wrap:wrap; gap:.6rem; align-items:center }
+    figure { margin:0 }
+    #viewport { overflow:auto; max-height:72vh; background:#060e1a }
+    #scene { display:block; max-width:100%; max-height:72vh; margin:auto }
+    #viewport.zoomed #scene { max-width:none; max-height:none }
+    #actions { display:flex; flex-wrap:wrap; gap:.9rem; align-items:center }
+    #actions a { white-space:nowrap }
+    #info { min-width:12em }
+    figcaption { margin:1.4rem 0 2.2rem }
+    p { margin:.6em 0 0; max-width:65ch }
+    #info,footer { color:#97adbe; font:500 .9rem/1.6 ui-monospace,monospace }
+    #info { text-align:right }
+    details { border-top:1px solid #41617a }
+    summary { cursor:pointer; padding:1rem 0; color:#62e4d7; font-weight:700 }
+    details img { display:block; width:100%; height:auto; margin:0 auto 1.5rem }
+    #swatches { max-width:1080px }
+    @media (max-width:720px) { #info { text-align:left } button { font-size:.9rem } header { gap:.6rem } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><img src="../artwork/mark.svg" width="124" height="84" alt=""><span>Space Wind <em>Dark</em></span></h1>
+    <a href="https://github.com/priard/omarchy-theme-spacewind-dark#install">Install on Omarchy ↗</a>
+  </header>
+  <main>
+    <form aria-label="Wallpaper settings">
+      <div class="choices" role="group" aria-label="Scene">
+        <button type="button" aria-pressed="true">Night Post</button>
+        <button type="button" aria-pressed="false">Spore Tide</button>
+        <button type="button" aria-pressed="false">Last Beacon</button>
+      </div>
+      <div class="choices"><label>Frame
+        <select id="edition">
+          <option value="32x9">32∶9 · Super ultrawide</option>
+          <option value="32x10">32∶10 · Wide desktop</option>
+          <option value="21x9">Ultrawide · 5K2K</option>
+          <option value="16x9">16∶9 · Widescreen</option>
+          <option value="16x10">16∶10 · Laptop</option>
+          <option value="3x2">3∶2 · Notebook</option>
+          <option value="4x3">4∶3 · Tablet</option>
+          <option value="9x16">9∶16 · Portrait</option>
+        </select>
+      </label>
+      <button id="zoom" type="button" title="Inspect at full resolution" aria-controls="viewport" aria-pressed="false">1∶1</button></div>
+    </form>
+    <figure>
+      <div id="viewport" tabindex="0" role="region" aria-label="Wallpaper preview. Scroll to explore at full resolution.">
+        <img id="scene" src="../backgrounds/1-night-post.webp" alt="A courier raises a brass lantern to a flying mail boat as red eyes appear in the sea mist.">
+      </div>
+      <figcaption aria-live="polite">
+        <div>
+          <h2 id="title">Night Post</h2>
+          <p id="caption">One lamp on the cliff. Three in the cabin. Then a row of red lights where the map shows open water.</p>
+        </div>
+        <div id="info">
+          <span>32 colors · </span><span id="size">7680 × 2160</span>
+          <div id="actions"><a id="open" href="../backgrounds/1-night-post.webp">Open image ↗</a>
+            <a id="pack" href="https://github.com/priard/omarchy-theme-spacewind-dark/releases/tag/v1.0.0">Get size pack ↓</a>
+          </div>
+        </div>
+      </figcaption>
+    </figure>
+    <details>
+      <summary>Desktop with Neovim and Foot</summary>
+      <img src="desktop.webp" loading="lazy" alt="Two midnight blue terminal windows frame the mail boat on the ultrawide desktop.">
+    </details>
+    <details>
+      <summary>Terminal palette and contrast</summary>
+      <img id="swatches" src="palette.png" loading="lazy" alt="The regular and bright ANSI colors. Body text measures 14.86 to 1, selection 11.10 to 1 and the lowest ANSI ink 7.62 to 1.">
+    </details>
+  </main>
+  <footer>
+    <span>Space Wind Dark · 32 colors · Bayer 8×8 · 1.0.0</span>
+    <a href="../backgrounds/intros/1-night-post.mp4">Night Post intro · 4.5 s</a>
+    <a href="../backgrounds/4-spore-drift.mp4">Spore Drift loop · 18 s</a>
+  </footer>
+  <script>
+    const get = id => document.getElementById(id)
+    const buttons = [...document.querySelectorAll('[role=group] button')]
+    const photo = get('scene')
+    const scenes = [
+      ['1-night-post', photo.alt, get('caption').textContent],
+      ['2-spore-tide', 'A courier in a skiff reaches for a blue spore under a canopy of glowing fungi.', 'The oar lies still. A blue spore hangs above her hand, and something on the far bank opens its eyes.'],
+      ['3-last-beacon', 'The courier and swallow wait beside a folded-wing aircraft as lightning reveals a wreck in the clouds.', 'The tower keeps its lamp burning. For a second, lightning picks out the ribs of the old airship.']
+    ]
+    const portraits = [
+      ['A crescent moon high above the courier, lantern and mail boat.', 'From the cliff she signals the pilot. Something stirs below the sails.'],
+      ['Glowing gills of giant fungi arch above the courier and her reflection.', 'She holds her breath as a single spore drifts down.'],
+      ['Timber rafters frame a grounded aircraft and the silhouette of a wreck.', 'Rain rattles on the roof. The last beacon still burns across the valley.']
+    ]
+    const viewport = get('viewport')
+    const zoom = get('zoom')
+    let active = 0
+    function fit() {
+      const actual = zoom.getAttribute('aria-pressed') === 'true'
+      zoom.textContent = actual ? 'Full scene' : '1∶1'
+      zoom.title = actual ? 'Fit the whole scene' : 'Inspect the Bayer pattern at full resolution'
+      viewport.classList.toggle('zoomed', actual)
+      photo.style.width = actual ? photo.naturalWidth / window.devicePixelRatio + 'px' : ''
+      viewport.scrollLeft = (viewport.scrollWidth - viewport.clientWidth) / 2
+      viewport.scrollTop = (viewport.scrollHeight - viewport.clientHeight) / 2
+      get('size').textContent = photo.naturalWidth + ' × ' + photo.naturalHeight
+    }
+    photo.addEventListener('load', fit)
+    zoom.addEventListener('click', () => {
+      zoom.setAttribute('aria-pressed', String(zoom.getAttribute('aria-pressed') !== 'true'))
+      fit()
+      if (viewport.classList.contains('zoomed')) viewport.focus({ preventScroll: true })
+    })
+    window.addEventListener('resize', fit)
+    function show() {
+      const [file, alt, caption] = scenes[active]
+      const edition = get('edition').value
+      const wide = edition === '32x9'
+      const folder = wide ? 'backgrounds' : 'editions/' + edition
+      const path = '../' + folder + '/' + file + '.webp'
+      buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === active)))
+      const [description, story] = edition === '9x16' ? portraits[active] : [alt, caption]
+      photo.alt = description
+      photo.src = path
+      get('title').textContent = buttons[active].textContent
+      get('caption').textContent = story
+      get('open').href = path
+      get('pack').href = 'https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.0/space-wind-dark-1.0.0-' + edition + '.zip'
+      if (photo.complete && photo.naturalWidth) fit()
+    }
+    buttons.forEach((b, i) => b.addEventListener('click', () => { active = i; show() }))
+    get('edition').addEventListener('change', show)
+    show()
+  </script>
+</body>
+</html>

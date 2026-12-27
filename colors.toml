@@ -1,0 +1,39 @@
+mode = "dark"
+
+# Spore light against the ink of the storm clouds.
+accent = "#62e4d7"
+selection = "#19394c"
+muted = "#90a9bc"
+
+splash_accent = "#ffb65c"
+splash_foreground = "#fff4db"
+icon_mark = "#ffb65c"
+
+background = "#091321"
+dark_background = "#060e1a"
+darker_background = "#030912"
+lighter_background = "#102235"
+
+foreground = "#dae8ed"
+dark_foreground = "#97adbe"
+light_foreground = "#e8f6f7"
+bright_foreground = "#fff4db"
+
+hyprland_active_border = "rgba(54dfd1ff) rgba(86aaffff) 35deg"
+hyprland_inactive_border = "rgba(60799588)"
+
+red = "#ff837e"
+yellow = "#ffd077"
+orange = "#ffab6d"
+green = "#90d796"
+cyan = "#6bd4e4"
+blue = "#8ab7ff"
+magenta = "#d4a3f7"
+brown = "#d6a986"
+
+bright_red = "#ff9ca5"
+bright_yellow = "#ffe4a0"
+bright_green = "#acfab2"
+bright_cyan = "#92fff3"
+bright_blue = "#b0d7ff"
+bright_magenta = "#efbaff"

@@ -1,0 +1,115 @@
+# Space Wind Dark · Omarchy 4.6
+# Opaque text surfaces keep wallpaper highlights and shadows out of the palette.
+[bar]
+background = "#060e1a"
+background-alpha = 1.0
+text = "#fff4db"
+active = "#ff837e"
+
+[hyprland]
+active-border = "rgba(54dfd1ff) rgba(86aaffff) 35deg"
+active-border-foreground = "rgba(62e4d7ff) rgba(8ab7ffff) 35deg"
+
+[controls]
+normal-color = "#dae8ed"
+normal-fill-alpha = 0.04
+normal-border = "#97adbe"
+normal-border-alpha = 0.83
+hover-cursor-color = "#8ab7ff"
+hover-cursor-fill-alpha = 0.09
+hover-cursor-border = "#8ab7ff"
+hover-cursor-border-alpha = 0.85
+focus-color = "#62e4d7"
+focus-fill-alpha = 0.1
+focus-border = "#62e4d7"
+focus-border-width = 2
+focus-border-alpha = 1.0
+selected-color = "#62e4d7"
+selected-fill-alpha = 0.15
+selected-border = "#62e4d7"
+selected-border-width = 1
+selected-border-alpha = 1.0
+selection-color = "#19394c"
+selection-fill-alpha = 1.0
+
+[popups]
+background = "#091321"
+background-alpha = 1.0
+text = "#dae8ed"
+border = "hyprland.active-border-foreground"
+border-alpha = 1.0
+
+[tooltip]
+background = "#060e1a"
+background-alpha = 1.0
+text = "#fff4db"
+border = "#62e4d7"
+border-alpha = 1.0
+
+[notifications]
+background = "#091321"
+background-alpha = 1.0
+text = "#dae8ed"
+border = "hyprland.active-border"
+border-alpha = 1.0
+countdown = "#ffb65c"
+
+[launcher]
+background = "#091321"
+background-alpha = 1.0
+text = "#dae8ed"
+border = "hyprland.active-border"
+border-alpha = 1.0
+scrim = "#030912"
+scrim-alpha = 0.48
+selected-background = "#19394c"
+selected-background-alpha = 1.0
+selected-text = "#fff4db"
+selected-border = "#62e4d7"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#091321"
+background-alpha = 1.0
+text = "#dae8ed"
+border = "hyprland.active-border"
+border-alpha = 1.0
+scrim = "#030912"
+scrim-alpha = 0.48
+selected-background = "#19394c"
+selected-background-alpha = 1.0
+selected-text = "#fff4db"
+selected-border = "#62e4d7"
+selected-border-alpha = 1.0
+
+[polkit]
+background = "#091321"
+background-alpha = 1.0
+text = "#fff4db"
+text-error = "#ff837e"
+border = "hyprland.active-border"
+border-error = "#ff837e"
+border-alpha = 1.0
+accent = "#48aba7"
+scrim = "#030912"
+scrim-alpha = 0.62
+
+[lock]
+background = "#091321"
+background-alpha = 1.0
+text = "#fff4db"
+placeholder = "#97adbe"
+text-error = "#ff837e"
+border = "#90a9bc"
+border-active = "hyprland.active-border"
+border-error = "#ff837e"
+border-alpha = 1.0
+selection = "#19394c"
+selection-alpha = 1.0
+
+[image-picker]
+text = "#fff4db"
+selected-border = "#62e4d7"
+selected-border-alpha = 1.0
+unselected-border = "#97adbe"
+unselected-border-alpha = 0.65
