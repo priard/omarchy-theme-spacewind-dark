@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 · 2026-12-27
+
+- Moved both of the Night Post pilot’s gloves onto the wooden wheel behind the glass. The brass canopy rib now passes in front of his sleeve.
+- Updated all Night Post sizes, both introductions and the previews.
+
 ## 1.0.1 · 2026-12-27
 
 - Restored the fifth sail of the Night Post windmill and redrew its tower and keeper’s cottage.

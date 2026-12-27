@@ -9,7 +9,7 @@ The luminous forest, giant insects and wind-driven aircraft are a tribute to
 *Nausicaä of the Valley of the Wind*. The three scenes share a 32-color
 palette and an 8 × 8 Bayer pattern.
 
-[Install](#install) · [Wallpapers](#wallpapers) · [Colors](#colors) · [Motion](#motion) · [Release 1.0.1](https://github.com/priard/omarchy-theme-spacewind-dark/releases/tag/v1.0.1)
+[Install](#install) · [Wallpapers](#wallpapers) · [Colors](#colors) · [Motion](#motion) · [Release 1.0.2](https://github.com/priard/omarchy-theme-spacewind-dark/releases/tag/v1.0.2)
 
 ![Neovim and Foot in midnight blue, with the courier and mail boat between them.](docs/desktop.webp)
 
@@ -31,16 +31,16 @@ Open the picker with **Ctrl + Shift + Super + Space** and look for the
 <details>
 <summary>Install just the theme from the compact archive</summary>
 
-Download the [theme archive](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1.tar.gz)
-and its [checksum](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1.tar.gz.sha256).
+Download the [theme archive](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2.tar.gz)
+and its [checksum](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2.tar.gz.sha256).
 From the download folder, verify and extract into a fresh directory.
 
 ```sh
 dest="$HOME/.config/omarchy/themes/space-wind-dark"
-sha256sum -c space-wind-dark-1.0.1.tar.gz.sha256 &&
+sha256sum -c space-wind-dark-1.0.2.tar.gz.sha256 &&
   mkdir -p "$HOME/.config/omarchy/themes" &&
   mkdir "$dest" &&
-  tar -xzf space-wind-dark-1.0.1.tar.gz --strip-components=1 -C "$dest"
+  tar -xzf space-wind-dark-1.0.2.tar.gz --strip-components=1 -C "$dest"
 ```
 
 The archive includes the panoramas, videos, picker cover, palette, shell,
@@ -79,22 +79,22 @@ omarchy theme install https://github.com/priard/omarchy-theme-spacewind-dark.git
 - **[Last Beacon](backgrounds/3-last-beacon.webp)** · Rain drums on the hangar roof. Lightning reveals the ribs of an old airship above the clouds.
 
 The theme ships with **7680 × 2160** panoramas.
-[Download Night Post as a PNG](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-night-post-7680x2160.png)
+[Download Night Post as a PNG](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-night-post-7680x2160.png)
 or choose a pack to match your screen. The raster is applied at each
 display size to keep the dots sharp. Each ZIP includes all three scenes.
 
 | Download all three scenes | Resolutions in the ZIP |
 | --- | --- |
-| [32∶9](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-32x9.zip) | 7680 × 2160, 5120 × 1440, 3840 × 1080 |
-| [32∶10](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-32x10.zip) | 7680 × 2400, 3840 × 1200 |
-| [Ultrawide](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-21x9.zip) | 5120 × 2160, 3840 × 1600, 3440 × 1440, 2560 × 1080 |
-| [16∶9](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-16x9.zip) | 5120 × 2880, 3840 × 2160, 2560 × 1440, 1920 × 1080 |
-| [16∶10](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-16x10.zip) | 4608 × 2880, 3840 × 2400, 2880 × 1800, 2560 × 1600, 1920 × 1200 |
-| [3∶2](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-3x2.zip) | 4320 × 2880, 3000 × 2000 |
-| [4∶3](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-4x3.zip) | 3840 × 2880, 2732 × 2048, 2048 × 1536 |
-| [9∶16](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-9x16.zip) | 2160 × 3840, 1440 × 2560, 1080 × 1920 |
+| [32∶9](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-32x9.zip) | 7680 × 2160, 5120 × 1440, 3840 × 1080 |
+| [32∶10](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-32x10.zip) | 7680 × 2400, 3840 × 1200 |
+| [Ultrawide](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-21x9.zip) | 5120 × 2160, 3840 × 1600, 3440 × 1440, 2560 × 1080 |
+| [16∶9](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-16x9.zip) | 5120 × 2880, 3840 × 2160, 2560 × 1440, 1920 × 1080 |
+| [16∶10](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-16x10.zip) | 4608 × 2880, 3840 × 2400, 2880 × 1800, 2560 × 1600, 1920 × 1200 |
+| [3∶2](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-3x2.zip) | 4320 × 2880, 3000 × 2000 |
+| [4∶3](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-4x3.zip) | 3840 × 2880, 2732 × 2048, 2048 × 1536 |
+| [9∶16](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-9x16.zip) | 2160 × 3840, 1440 × 2560, 1080 × 1920 |
 
-[Checksums for all packs](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-packs.sha256) · [Browse individual editions](editions)
+[Checksums for all packs](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-packs.sha256) · [Browse individual editions](editions)
 
 Each scene has a panorama, a desktop painting and a separate vertical
 composition. The eight packs cover 26 display sizes and contain 78 lossless
@@ -169,7 +169,7 @@ when Omarchy background intros and Hyprland animations are enabled.
 exact 32-color palette.
 
 The included clips are 5120 × 1440 and 3840 × 1080 respectively. A
-[7680 × 2160 motion pack](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.1/space-wind-dark-1.0.1-motion-32x9.zip)
+[7680 × 2160 motion pack](https://github.com/priard/omarchy-theme-spacewind-dark/releases/download/v1.0.2/space-wind-dark-1.0.2-motion-32x9.zip)
 is available for systems that can decode 10-bit HEVC at that resolution.
 
 With the theme active, the first command starts the loop and the second
